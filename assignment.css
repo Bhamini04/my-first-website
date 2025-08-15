@@ -1,0 +1,156 @@
+.header{
+    background-color: #4CAF50;
+    color: white;
+    text-align: center;
+    padding: 1em 0;
+}
+.navbar {
+    display: flex;
+    justify-content: center;
+    background-color: #333;
+}
+.navbar a {
+    color: white;
+    padding: 14px 20px;
+    text-decoration: none;
+    text-align: center;
+}
+.navbar a:hover {
+    background-color: #ddd;
+    color: black;
+}
+.content {
+    padding: 20px;
+}
+.content-title {
+    font-size: 24px;
+    margin-bottom: 20px;
+    color:#046007;
+    text-align: center;
+
+}
+.student-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: rgb(152, 225, 43);
+    margin: 20px 0;
+    border-radius: 12px;
+}
+.student-table th, .student-table td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    /*border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+    border-bottom-right-radius: 12px;
+    border-bottom-left-radius: 12px;*/
+}
+
+.student-table th {
+    background-color: #4CAF50;
+    color: white;
+}
+.image {
+    width: 300px;              /* Fixed width */
+    height: auto;              /* Keeps the aspect ratio */
+    border-radius: 15px;       /* Rounded corners */
+    border: 5px solid #4CAF50; /* Green border */
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3); /* Shadow effect */
+    transition: transform 0.3s ease; /* Smooth hover animation */
+    display: block;           /* Makes image behave like a block element */
+    margin: 0 auto;           /* Centers it horizontally */
+    width: 300px;
+    border-radius: 15px;
+}
+
+.image:hover {
+    transform: scale(1.05); /* Slight zoom on hover */
+}
+.contact {
+    margin-top: 20px;
+    font-size: 20px;
+    color: rgb(2, 92, 2);
+    text-align: center;
+}
+
+
+
+.container{
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+label {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 5px;
+}
+
+input, textarea{
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+    transition: border-color 0.3s;
+}
+
+input:focus, textarea:focus {
+    border-color: #4CAF50;
+    outline: none;
+}
+
+.button {
+    width: 100%;
+    background: #4CAF50;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition-behavior: background 0.3s;
+}
+
+button:hover {
+    background: #45a049;
+}
+.footer {
+    text-align: center;
+    padding: 12px;
+    background: #333;
+    color: white;
+}
+.row-red {
+    background-color:rgb(42, 195, 42) ;
+}
+.row-green {
+    background-color:rgb(152, 251, 152) ;
+}
+.row-blue {
+    background-color:rgb(59, 235, 46) ;
+}
+.student-table tr > th:first-child,
+.student-table tr > td:first-child {
+    border-top-left-radius: 8px;
+    border-bottom-left-radius: 8px;
+}
+.student-table tr > th:last-child,
+.student-table tr > td:last-child {
+    border-top-right-radius: 8px;
+    border-bottom-right-radius: 8px;
+}
+
+/* Default theme */
+body {
+    background-color: white;
+    color: black;
+}
+
+/* Dark theme */
+body.dark {
+    background-color: #121212;
+    color: white;
+}
+
